@@ -1,0 +1,292 @@
+[
+  {
+    "chunk_id": "alny-oxlumo",
+    "template": "extract_all",
+    "raw": "{\n  \"programs\": [\n    {\n      \"name\": \"Lumasiran\",\n      \"aliases\": [\"lumasiran\"],\n      \"mechanism_of_action\": \"degrades HAO1 mRNA and reduces the synthesis of GO, inhibiting hepatic production of oxalate, the toxic metabolite responsible for the clinical manifestations of PH1\",\n      \"target\": \"hydroxyacid oxidase 1, or HAO1\",\n      \"indication\": \"treatment of PH1\",\n      \"status\": \"approved\",\n      \"clinical_trials\": \"not specified\",\n      \"upcoming_milestones\": \"pending\"\n    }\n  ]\n}"
+  },
+  {
+    "chunk_id": "alny-oxlumo",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"lumasiran\", \"hydroxyacid oxidase 1\", \"go\"]}"
+  },
+  {
+    "chunk_id": "alny-oxlumo",
+    "template": "single_drug",
+    "raw": "{\n  \"name\": \"Lumasiran\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"hydroxyacid oxidase 1, or HAO1\",\n  \"indication\": \"Treatment of hyperoxaluria type 1\",\n  \"status\": \"Approved\",\n  \"clinical_trials\": [\n    {\n      \"year\": 2023,\n      \"title\": \"Phase I Clinical Trial for Treatment of Hyperoxaluria Type 1\"\n    },\n    {\n      \"year\": 2024,\n      \"title\": \"Phase IIb/III Clinical Trial for Treatment of Hyperoxaluria Type 1\"\n    }\n  ],\n  \"upcoming_milestones\": []\n}"
+  },
+  {
+    "chunk_id": "alny-oxlumo",
+    "template": "mechanism",
+    "raw": "```json\n{\n  \"name\": \"OXLUMO\",\n  \"mechanism_of_action\": \"degrades HAO1 mRNA and reduces the synthesis of GO, inhibiting hepatic production of oxalate, the toxic metabolite responsible for the clinical manifestations of PH1\",\n  \"target\": \"hydroxyacid oxidase 1, or HAO1\"\n}\n```"
+  },
+  {
+    "chunk_id": "alny-elebsiran",
+    "template": "extract_all",
+    "raw": "```json\n{\n  \"programs\": [\n    {\n      \"name\": \"Elebsiran\",\n      \"aliases\": [\"ALN-HBV02 (VIR-2218)\", \"Chronic Hepatitis Delta Virus Infection\"],\n      \"mechanism_of_action\": \"targeting the HBV genome\",\n      \"target\": \"HBV genome\",\n      \"indication\": \"chronic hepatitis delta, or CHD\",\n      \"status\": \"in development\",\n      \"clinical_trials\": [\n        {\n          \"name\": \"ECLIPSE 1 Phase 3 Clinical Trial\",\n          \"start_date\": \"January 2026\",\n          \"end_date\": \"April 2026\"\n        },\n        {\n          \"name\": \"ECLIPSE 2 Phase 3 Clinical Trial\",\n          \"start_date\": \"March 2025\",\n          \"end_date\": \"July 2025\"\n        },\n        {\n          \"name\": \"ECLIPSE 3 Phase 2b Clinical Trial\",\n          \"start_date\": \"January 2026\",\n          \"end_date\": \"June 2026\"\n        }\n      ],\n      \"upcoming_milestones\": [\n        {\n          \"name\": \"Topline data from ECLIPSE 2 and 3\",\n          \"date\": \"First quarter of 2027\"\n        }\n      ]\n    }\n  ]\n}\n```"
+  },
+  {
+    "chunk_id": "alny-elebsiran",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"elebsiran\"]}"
+  },
+  {
+    "chunk_id": "alny-elebsiran",
+    "template": "single_drug",
+    "raw": "```json\n{\n  \"name\": \"Elebsiran\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"HBV genome\",\n  \"indication\": \"Chronic hepatitis delta, or CHD\",\n  \"status\": \"Phase 3\",\n  \"clinical_trials\": [\n    {\n      \"title\": \"ECLIPSE 1 Phase 3 clinical trial in CHD\",\n      \"start_date\": \"January 2026\",\n      \"end_date\": \"April 2026\"\n    },\n    {\n      \"title\": \"ECLIPSE 2 Phase 3 clinical trial\",\n      \"start_date\": \"March 2025\",\n      \"end_date\": \"September 2025\"\n    },\n    {\n      \"title\": \"ECLIPSE 3 Phase 2b trial\",\n      \"start_date\": \"January 2026\",\n      \"end_date\": \"June 2026\"\n    }\n  ],\n  \"upcoming_milestones\": []\n}\n```"
+  },
+  {
+    "chunk_id": "alny-elebsiran",
+    "template": "mechanism",
+    "raw": "{\n  \"name\": \"Elebsiran\",\n  \"mechanism_of_action\": \"Inhibits expression of all HBV proteins, including hepatitis B surface antigen.\",\n  \"target\": \"HBV genome\"\n}"
+  },
+  {
+    "chunk_id": "alny-htt02",
+    "template": "extract_all",
+    "raw": "```json\n{\n  \"programs\": [\n    {\n      \"name\": \"Aln-HdTt02\",\n      \"aliases\": [\"Aln-HTt02\", \"Aln-HdTt02\"],\n      \"mechanism_of_action\": \"intrathecally administered RNAi therapeutic targeting huntingtin, or HTT, that is in development, in collaboration with Regeneron, for the treatment of HD.\",\n      \"target\": \"exon 1 of the HTT messenger RNA\",\n      \"indication\": \"inhibiting huntingtin protein\",\n      \"status\": \"investigational\",\n      \"clinical_trials\": {\n        \"start_date\": \"September 2024\",\n        \"end_date\": \"November 2024\",\n        \"phase\": \"Phase 1b\"\n      },\n      \"upcoming_milestones\": []\n    }\n  ]\n}\n```"
+  },
+  {
+    "chunk_id": "alny-htt02",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"ALN-HTT02\"]}"
+  },
+  {
+    "chunk_id": "alny-htt02",
+    "template": "single_drug",
+    "raw": "```json\n{\n  \"name\": \"ALN-HTT02\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"huntingtin\",\n  \"indication\": \"intrathecally administered RNAi therapeutic targeting huntingtin\",\n  \"status\": \"Phase 1b\",\n  \"clinical_trials\": [\n    {\n      \"date\": \"September 2024\",\n      \"phase\": \"Nonclinical data\"\n    },\n    {\n      \"date\": \"November 2024\",\n      \"phase\": \"Nonclinical data\"\n    },\n    {\n      \"date\": \"February 2025\",\n      \"phase\": \"Nonclinical data\"\n    }\n  ],\n  \"upcoming_milestones\": []\n}\n```"
+  },
+  {
+    "chunk_id": "alny-htt02",
+    "template": "mechanism",
+    "raw": "```json\n{\n  \"name\": \"ALN-HTT02\",\n  \"mechanism_of_action\": \"targeting huntingtin, or HTT, mRNA\",\n  \"target\": \"conserved sequence in exon 1 of the HTT messenger RNA\"\n}\n```"
+  },
+  {
+    "chunk_id": "wve-006-mech",
+    "template": "extract_all",
+    "raw": "```json\n{\n  \"programs\": [\n    {\n      \"name\": \"RestorAATion-1\",\n      \"aliases\": [\"Restoration-1\"],\n      \"mechanism_of_action\": \"In vitro analysis shows specificity to SERPINA1 RNA.\",\n      \"target\": \"Serpine1\",\n      \"indication\": \"AATD\",\n      \"status\": \"Phase 1b/2a\",\n      \"clinical_trials\": \"Single ascending dose and multiple ascending dose portions\",\n      \"upcoming_milestones\": \"Safety, tolerability, pharmacodynamics, pharmacokinetics\"\n    },\n    {\n      \"name\": \"RestorAATion-2\",\n      \"aliases\": [],\n      \"mechanism_of_action\": \"\",\n      \"target\": \"\",\n      \"indication\": \"AATD\",\n      \"status\": \"Not specified\",\n      \"clinical_trials\": \"\",\n      \"upcoming_milestones\": \"\"\n    }\n  ]\n}\n```"
+  },
+  {
+    "chunk_id": "wve-006-mech",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"WVE-006\"]}"
+  },
+  {
+    "chunk_id": "wve-006-mech",
+    "template": "single_drug",
+    "raw": "```json\n{\n  \"name\": \"\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"SERPINA1\",\n  \"indication\": \"RNA editing\",\n  \"status\": \"In clinical development\",\n  \"clinical_trials\": [\n    {\n      \"study_name\": \"RestorAATion-1\",\n      \"start_date\": \"\",\n      \"end_date\": \"\",\n      \"protocol_details\": \"\"\n    },\n    {\n      \"study_name\": \"RestorAATion-2\",\n      \"start_date\": \"\",\n      \"end_date\": \"\",\n      \"protocol_details\": \"\"\n    }\n  ],\n  \"upcoming_milestones\": []\n}\n```"
+  },
+  {
+    "chunk_id": "wve-006-mech",
+    "template": "mechanism",
+    "raw": "```json\n{\n  \"name\": \"WVE-006\",\n  \"mechanism_of_action\": \"Helmholtz Endoscopy Institute\",\n  \"target\": \"SERPINA1\"\n}\n```"
+  },
+  {
+    "chunk_id": "wve-006-data",
+    "template": "extract_all",
+    "raw": "{\n    \"programs\": [\n        {\n            \"name\": \"RestorAATion-2\",\n            \"aliases\": [\"Restoration-2\"],\n            \"mechanism_of_action\": \"endogenous regulation and dynamic increased secretion of AAT protein during an acute phase response\",\n            \"target\": \"endogenous regulation and dynamic increased secretion of AAT protein during an acute phase response\",\n            \"indication\": \"Endocrine disorders\",\n            \"status\": \"ongoing\",\n            \"clinical_trials\": {\n                \"200 mg single dose (n=8)\": \"Clinical trials completed\"\n            },\n            \"upcoming_milestones\": []\n        }\n    ]\n}"
+  },
+  {
+    "chunk_id": "wve-006-data",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"WVE-006\"]}"
+  },
+  {
+    "chunk_id": "wve-006-data",
+    "template": "single_drug",
+    "raw": "```json\n{\n  \"name\": \"\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"\",\n  \"indication\": \"Restoration of AAT levels\",\n  \"status\": \"Completed\",\n  \"clinical_trials\": [\n    {\n      \"study_name\": \"RestorAATion-2\",\n      \"start_date\": \"\",\n      \"end_date\": \"\",\n      \"number_of_participants\": \"\"\n    }\n  ],\n  \"upcoming_milestones\": []\n}\n```"
+  },
+  {
+    "chunk_id": "wve-006-data",
+    "template": "mechanism",
+    "raw": "```json\n{\n  \"name\": \"WVE-006\",\n  \"mechanism_of_action\": \"endogenous regulation and dynamic increased secretion of AAT protein during an acute phase response\",\n  \"target\": \"endogenous regulation\"\n}\n```"
+  },
+  {
+    "chunk_id": "wve-n531-mech",
+    "template": "extract_all",
+    "raw": "```json\n{\n  \"programs\": [\n    {\n      \"name\": \"WVE-N531\",\n      \"aliases\": [\"WVE-N531\", \"PN\"],\n      \"mechanism_of_action\": \"Skip exon 53 during pre-mRNA processing\",\n      \"target\": \"Dystrophin gene\",\n      \"indication\": \"Addressing approximately 8-10% of DMD cases\",\n      \"status\": \"First Splicing Candidate\",\n      \"clinical_trials\": \"\",\n      \"upcoming_milestones\": \"\"\n    }\n  ]\n}\n```"
+  },
+  {
+    "chunk_id": "wve-n531-mech",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"WVE-N531\"]}"
+  },
+  {
+    "chunk_id": "wve-n531-mech",
+    "template": "single_drug",
+    "raw": "```json\n{\n  \"name\": \"\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"\",\n  \"indication\": \"Dystrophic muscular dystrophy\",\n  \"status\": \"Phase III Clinical Trial\",\n  \"clinical_trials\": [\n    {\n      \"year\": \"2023\",\n      \"phase\": \"III\"\n    }\n  ],\n  \"upcoming_milestones\": []\n}\n```"
+  },
+  {
+    "chunk_id": "wve-n531-mech",
+    "template": "mechanism",
+    "raw": "```json\n{\n  \"name\": \"WVE-N531\",\n  \"mechanism_of_action\": \"Skip exon 53 during pre-mRNA processing to restore dystrophin mRNA reading frame and produce a truncated, functional dystrophin protein.\",\n  \"target\": \"Cellular splicing machinery\"\n}\n```"
+  },
+  {
+    "chunk_id": "wve-n531-data",
+    "template": "extract_all",
+    "raw": "{\n    \"programs\": [\n        {\n            \"name\": \"Forward-53\",\n            \"aliases\": [\"WVE-N531\"],\n            \"mechanism_of_action\": \"Stabilizing dystrophin expression and reducing inflammation and necrosis.\",\n            \"target\": \"Myoblasts and myofibers\",\n            \"indication\": \"Muscle regeneration\",\n            \"status\": \"Phase 1b/2a proof-of-concept\",\n            \"clinical_trials\": \"Biopsy data collected from 8 boys after 24 and 48 weeks, and safety and functional outcome assessments for all participants\",\n            \"upcoming_milestones\": \"First-ever demonstration of substantial improvements in muscle health with exon skipping\"\n        }\n    ]\n}"
+  },
+  {
+    "chunk_id": "wve-n531-data",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"WVE-N531\"]}"
+  },
+  {
+    "chunk_id": "wve-n531-data",
+    "template": "single_drug",
+    "raw": "```json\n{\n  \"name\": \"Forward-53\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"myogenic stem cells, myofibers\",\n  \"indication\": \"Muscle regeneration\",\n  \"status\": \"Phase 1b/2a\",\n  \"clinical_trials\": [\n    {\n      \"study_id\": \"FORWARD-53\",\n      \"start_date\": \"2022-09-01\",\n      \"end_date\": \"2023-08-31\"\n    }\n  ],\n  \"upcoming_milestones\": []\n}\n```"
+  },
+  {
+    "chunk_id": "wve-n531-data",
+    "template": "mechanism",
+    "raw": "```json\n{\n  \"name\": \"WVE-N531\",\n  \"mechanism_of_action\": \"Stabilization of dystrophin expression and stabilization of WVE-N531\",\n  \"target\": \"Dystrophin\"\n}\n```"
+  },
+  {
+    "chunk_id": "wve-bifunctional-neg",
+    "template": "extract_all",
+    "raw": "```json\n{\n  \"programs\": [\n    {\n      \"name\": \"RNA editing\",\n      \"aliases\": [\"RNA editing\"],\n      \"mechanism_of_action\": \"Correcting the disease-causing mutation\",\n      \"target\": \"UGP2\",\n      \"indication\": \"Monogenic diseases\",\n      \"status\": \"Clinical trials\",\n      \"clinical_trials\": \"Yes\",\n      \"upcoming_milestones\": \"Further preclinical studies\"\n    },\n    {\n      \"name\": \"RNAi\",\n      \"aliases\": [\"RNAi\"],\n      \"mechanism_of_action\": \"Uploading mRNA transcripts\",\n      \"target\": \"TTR\",\n      \"indication\": \"Stimulation of protein levels\",\n      \"status\": \"Clinical trials\",\n      \"clinical_trials\": \"Yes\",\n      \"upcoming_milestones\": \"Further preclinical studies\"\n    }\n  ]\n}\n```"
+  },
+  {
+    "chunk_id": "wve-bifunctional-neg",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"RNA editing\", \"RNAi\", \"GalNAc-conjugated oligonucleotide\", \"TTR\", \"UGP2\"]}"
+  },
+  {
+    "chunk_id": "ionis-dawnzera",
+    "template": "extract_all",
+    "raw": "```json\n{\n  \"programs\": [\n    {\n      \"name\": \"DawnZera\",\n      \"aliases\": [\"PKK\"],\n      \"mechanism_of_action\": \"prekallikrein, or PKK, directed antisense oligonucleotide\",\n      \"target\": \"inflammatory mediators associated with acute attacks of HAE\",\n      \"indication\": \"prophylaxis to prevent attacks of hereditary angioedema, or HAE, in adult and pediatric patients 12 years of age and older\",\n      \"status\": \"approved\",\n      \"clinical_trials\": {\n        \"Ole Study\": \"Phase 3 OLE study\",\n        \"Ole Plus Study\": \"Phase 3 OLE plus study\",\n        \"Ole Switch Cohort\": \"Phase 2 study\"\n      },\n      \"upcoming_milestones\": []\n    }\n  ]\n}\n```"
+  },
+  {
+    "chunk_id": "ionis-dawnzera",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"Dawnzaera\"]}"
+  },
+  {
+    "chunk_id": "ionis-dawnzera",
+    "template": "single_drug",
+    "raw": "{\n  \"name\": \"DAWNZERA\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"PKK\",\n  \"indication\": \"prophylaxis to prevent attacks of hereditary angioedema, or HAE, in adult and pediatric patients 12 years of age and older\",\n  \"status\": \"approved\",\n  \"clinical_trials\": [\n    {\n      \"study_name\": \"OASIS-HAE\",\n      \"start_date\": \"August 2025\",\n      \"end_date\": \"January 2026\"\n    },\n    {\n      \"study_name\": \"OASISplus\",\n      \"start_date\": \"February 2024\",\n      \"end_date\": \"Present\"\n    }\n  ],\n  \"upcoming_milestones\": []\n}"
+  },
+  {
+    "chunk_id": "ionis-dawnzera",
+    "template": "mechanism",
+    "raw": "```json\n{\n  \"name\": \"DawnZera\",\n  \"mechanism_of_action\": \"prekallikrein, or PKK, directed antisense oligonucleotide\",\n  \"target\": \"inflammatory mediators\"\n}\n```"
+  },
+  {
+    "chunk_id": "ionis-olezarsen-shtg",
+    "template": "extract_all",
+    "raw": "{\n    \"programs\": [\n        {\n            \"name\": \"Core\",\n            \"aliases\": [\"CORE\", \"CORE2\"],\n            \"mechanism_of_action\": \"reduce apoC-III production\",\n            \"target\": \"apoC-III\",\n            \"indication\": \"sHTG\",\n            \"status\": \"under review\",\n            \"clinical_trials\": \"three Phase 3 studies\",\n            \"upcoming_milestones\": \"NNT = 20\"\n        },\n        {\n            \"name\": \"ESSENCE\",\n            \"aliases\": [],\n            \"mechanism_of_action\": \"\",\n            \"target\": \"\",\n            \"indication\": \"sHTG\",\n            \"status\": \"ongoing\",\n            \"clinical_trials\": \"one Phase 3 study\",\n            \"upcoming_milestones\": \"\"\n        }\n    ]\n}"
+  },
+  {
+    "chunk_id": "ionis-olezarsen-shtg",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"Olezarsen\"]}"
+  },
+  {
+    "chunk_id": "ionis-olezarsen-shtg",
+    "template": "single_drug",
+    "raw": "{\n  \"name\": \"Olezarsen\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"RNA\",\n  \"indication\": \"sHTG\",\n  \"status\": \"Under review by the FDA\",\n  \"clinical_trials\": [\n    {\n      \"study_name\": \"CORE\",\n      \"start_date\": \"\",\n      \"end_date\": \"\",\n      \"number_of_patients\": 22,\n      \"event_count\": 7,\n      \"event_rate\": 0.001\n    },\n    {\n      \"study_name\": \"CORE2\",\n      \"start_date\": \"\",\n      \"end_date\": \"\",\n      \"number_of_patients\": 22,\n      \"event_count\": 7,\n      \"event_rate\": 0.001\n    },\n    {\n      \"study_name\": \"ESSENCE\",\n      \"start_date\": \"\",\n      \"end_date\": \"\",\n      \"number_of_patients\": 17,\n      \"event_count\": 86,\n      \"event_rate\": 0.0085\n    }\n  ],\n  \"upcoming_milestones\": []\n}"
+  },
+  {
+    "chunk_id": "ionis-olezarsen-shtg",
+    "template": "mechanism",
+    "raw": "```json\n{\n  \"name\": \"olezarsen\",\n  \"mechanism_of_action\": \"RNA-targeted medicine\",\n  \"target\": \"apoC-III\"\n}\n```"
+  },
+  {
+    "chunk_id": "ionis-sefaxersen",
+    "template": "extract_all",
+    "raw": "{\n    \"programs\": [\n        {\n            \"name\": \"IMAGINATION\",\n            \"aliases\": \"\",\n            \"mechanism_of_action\": \"reduce the production of complement factor B, or FB, and to lower activation of the alternative complement pathway\",\n            \"target\": \"Genetic association studies have shown that overaction of the alternative complement pathway has been associated with the development of several complement-mediated diseases, including immunoglobulin A nephropathy, or IgAN\",\n            \"indication\": \"Immunoglobulin A nephropathy, or IgAN\",\n            \"status\": \"ongoing development and commercialization\",\n            \"clinical_trials\": \"Phase 3 study\",\n            \"upcoming_milestones\": \"\"\n        }\n    ]\n}"
+  },
+  {
+    "chunk_id": "ionis-sefaxersen",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"IONIS-FB-L Rx\", \"sefaxersen\"]}"
+  },
+  {
+    "chunk_id": "ionis-sefaxersen",
+    "template": "single_drug",
+    "raw": "{\n  \"name\": \"\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"RNA\",\n  \"indication\": \"Complement factor B reduction, IgAN\",\n  \"status\": \"Phase 3\",\n  \"clinical_trials\": [\n    {\n      \"year\": \"2023\",\n      \"title\": \"IMAGINATION\",\n      \"study_design\": \"Placebo-controlled Phase 3 study\",\n      \"protocol_number\": \"RO7434656\"\n    }\n  ],\n  \"upcoming_milestones\": []\n}"
+  },
+  {
+    "chunk_id": "ionis-sefaxersen",
+    "template": "mechanism",
+    "raw": "{\n  \"name\": \"Sefaxersen\",\n  \"mechanism_of_action\": \"Reduce the production of complement factor B and lower activation of the alternative complement pathway\",\n  \"target\": \"Complement factor B\"\n}"
+  },
+  {
+    "chunk_id": "arwr-zodasiran",
+    "template": "extract_all",
+    "raw": "```json\n{\n  \"programs\": [\n    {\n      \"name\": \"Homozygous Familial Hypercholesterolemia (HoFH)\",\n      \"aliases\": \"\",\n      \"mechanism_of_action\": \"Angiopoietin-like protein 3 (ANGPTL3) inhibition\",\n      \"target\": \"ANGPTL3\",\n      \"indication\": \"Atherosclerotic coronary heart disease and cardiovascular events\",\n      \"status\": \"Phase 3 clinical trial\",\n      \"clinical_trials\": \"YOSEMITE\",\n      \"upcoming_milestones\": \"\"\n    }\n  ]\n}\n```"
+  },
+  {
+    "chunk_id": "arwr-zodasiran",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"Zodasiran\"]}"
+  },
+  {
+    "chunk_id": "arwr-zodasiran",
+    "template": "single_drug",
+    "raw": "```json\n{\n  \"name\": \"\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"angptl\",\n  \"indication\": \"homely familial hypercholesterolemia (HoFH)\",\n  \"status\": \"Phase 3\",\n  \"clinical_trials\": {\n    \"phase_3\": [\n      {\n        \"start_date\": \"mid-2027\",\n        \"end_date\": \"mid-2028\"\n      }\n    ]\n  },\n  \"upcoming_milestones\": []\n}\n```"
+  },
+  {
+    "chunk_id": "arwr-zodasiran",
+    "template": "mechanism",
+    "raw": "```json\n{\n  \"name\": \"zodasiran\",\n  \"mechanism_of_action\": \"reduce production of angiopoietin-like protein 3 (ANGPTL3)\",\n  \"target\": \"angiopoietin-like protein 3\"\n}\n```"
+  },
+  {
+    "chunk_id": "arwr-mapt",
+    "template": "extract_all",
+    "raw": "```json\n{\n  \"programs\": [\n    {\n      \"name\": \"ARO-MAPT\",\n      \"aliases\": [\"Arrowhead's first RNAi-based therapy\", \"Preclinical study\"],\n      \"mechanism_of_action\": \"Preventing or potentially reversing tau protein accumulation in subjects with mild cognitive impairment due to Alzheimer\u2019s disease and mild Alzheimer\u2019s disease dementia.\",\n      \"target\": \"Microtubule associated protein tau (MAPT)\",\n      \"indication\": \"Prevention or slowing disease progression\",\n      \"status\": \"Phase 1/2a clinical trial\",\n      \"clinical_trials\": \"Interim data from the Phase 1/2a study\",\n      \"upcoming_milestones\": \"Mean cerebrospinal fluid total tau reduction of 73% on Day 105\"\n    }\n  ]\n}\n```"
+  },
+  {
+    "chunk_id": "arwr-mapt",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"ARO-MAPT\"]}"
+  },
+  {
+    "chunk_id": "arwr-mapt",
+    "template": "single_drug",
+    "raw": "```json\n{\n  \"name\": \"ARO-MAPT\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"microtubule associated protein tau (MAPT)\",\n  \"indication\": \"Prevention or slowing of disease progression in individuals with mild cognitive impairment due to Alzheimer\u2019s disease and mild Alzheimer\u2019s disease dementia\",\n  \"status\": \"Phase 1/2a clinical trial\",\n  \"clinical_trials\": [\n    {\n      \"start_date\": \"Not provided\",\n      \"end_date\": \"Not provided\"\n    }\n  ],\n  \"upcoming_milestones\": []\n}\n```"
+  },
+  {
+    "chunk_id": "arwr-mapt",
+    "template": "mechanism",
+    "raw": "```json\n{\n  \"name\": \"ARO-MAPT\",\n  \"mechanism_of_action\": \"Prevent or potentially reverse tau protein accumulation by silencing MAPT gene expression.\",\n  \"target\": \"Microtubule-associated protein tau\"\n}\n```"
+  },
+  {
+    "chunk_id": "arwr-fazirsiran",
+    "template": "extract_all",
+    "raw": "```json\n{\n  \"programs\": [\n    {\n      \"name\": \"REDWOOD\",\n      \"aliases\": [\"Redwood\"],\n      \"mechanism_of_action\": \"Prevention and potential reversal of Z-AAT accumulation-related liver injury and fibrosis.\",\n      \"target\": \"Inflammatory Z-AAT protein\",\n      \"indication\": \"Prevention and potential reversal of liver disease caused by Z-AAT accumulation.\",\n      \"status\": \"Phase 3\",\n      \"clinical_trials\": \"Multiple Phase 3 studies\",\n      \"upcoming_milestones\": \"Not specified\"\n    }\n  ]\n}\n```"
+  },
+  {
+    "chunk_id": "arwr-fazirsiran",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"fazirsiran\", \"redwood study\"]}"
+  },
+  {
+    "chunk_id": "arwr-fazirsiran",
+    "template": "single_drug",
+    "raw": "```json\n{\n  \"name\": \"fazirsiran\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"Z-AAT protein\",\n  \"indication\": \"Liver disease associated with alpha-1 antitrypsin deficiency (AATD)\",\n  \"status\": \"Phase 3\",\n  \"clinical_trials\": [\n    {\n      \"study_name\": \"REDWOOD\",\n      \"start_date\": \"\",\n      \"end_date\": \"\"\n    }\n  ],\n  \"upcoming_milestones\": []\n}\n```"
+  },
+  {
+    "chunk_id": "arwr-fazirsiran",
+    "template": "mechanism",
+    "raw": "```json\n{\n  \"name\": \"fazirsiran\",\n  \"mechanism_of_action\": \"silencing the AAT gene\",\n  \"target\": \"alpha-1 antitrypsin\"\n}\n```"
+  },
+  {
+    "chunk_id": "arwr-srp1003",
+    "template": "extract_all",
+    "raw": "```json\n{\n  \"programs\": [\n    {\n      \"name\": \"Sarepta\",\n      \"aliases\": \"\",\n      \"mechanism_of_action\": \"\",\n      \"target\": \"DMPK gene\",\n      \"indication\": \"Reduce expression of the dystrophia myotonica protein kinase (DMPK) gene\",\n      \"status\": \"Phase 1/2a\",\n      \"clinical_trials\": \"Currently investigating ARO-DM1 in a Phase 1/2a clinical trial\",\n      \"upcoming_milestones\": \"\"\n    }\n  ]\n}\n```"
+  },
+  {
+    "chunk_id": "arwr-srp1003",
+    "template": "list_names",
+    "raw": "{\"drugs\": [\"SRP-1003\"]}"
+  },
+  {
+    "chunk_id": "arwr-srp1003",
+    "template": "single_drug",
+    "raw": "```json\n{\n  \"name\": \"Sarepta Therapeutics\",\n  \"aliases\": [],\n  \"mechanism_of_action\": \"\",\n  \"target\": \"DMPK gene\",\n  \"indication\": \"Type 1 myotonic dystrophy (DM1)\",\n  \"status\": \"Phase 1/2a\",\n  \"clinical_trials\": [\n    {\n      \"study_name\": \"ARO-DM1\",\n      \"start_date\": \"\",\n      \"end_date\": \"\",\n      \"protocol_number\": \"\"\n    }\n  ],\n  \"upcoming_milestones\": []\n}\n```"
+  },
+  {
+    "chunk_id": "arwr-srp1003",
+    "template": "mechanism",
+    "raw": "```json\n{\n  \"name\": \"Sarepta Therapeutics\",\n  \"mechanism_of_action\": \"Reduce expression of the dystrophia myotonica protein kinase (DMPK) gene\",\n  \"target\": \"DMPK\"\n}\n```"
+  }
+]

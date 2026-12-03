@@ -1,0 +1,18 @@
+# Python / venv
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Model artifacts (large; never commit weights)
+runs/
+*.safetensors
+*.bin
+*.gguf
+*.ggml
+ollama/
+models/
+
+# Training / eval byproducts (regenerable)
+*.log

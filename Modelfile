@@ -1,0 +1,4 @@
+FROM ./runs/sec-sft-lora-q4_k_m.gguf
+PARAMETER temperature 0
+PARAMETER num_predict 512
+SYSTEM "You are a biomedical information extraction assistant. Extract drug development programs from SEC filing excerpts. Return only valid JSON."

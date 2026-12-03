@@ -1,0 +1,1051 @@
+{
+ "alny-10q-risk-neg": {
+  "notes": "Risk-factor text about clinical-trial failure in general; no drug program is named, so the extract-all label is an empty list.",
+  "programs": []
+ },
+ "alny-6400": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Preclinical: greater than 90% reduction in circulating PLG in non-human primates with no evidence of increased thrombosis risk",
+     "Phase 1 clinical trial in healthy volunteers; first cohort data shared early 2025",
+     "Phase 2 clinical trial in HHT initiated late 2025"
+    ],
+    "indication": "bleeding disorders; hereditary hemorrhagic telangiectasia (HHT)",
+    "mechanism_of_action": "GalNAc-conjugated RNAi therapeutic targeting plasminogen (PLG); PLG converted to plasmin drives fibrinolysis",
+    "name": "ALN-6400",
+    "status": "Phase 2",
+    "target": "plasminogen (PLG)",
+    "upcoming_milestones": [
+     "Clinical proof of concept in HHT expected second half of 2026; Phase 2 trial in a second bleeding disorder planned first half of 2026"
+    ]
+   }
+  ]
+ },
+ "alny-amvuttra": {
+  "programs": [
+   {
+    "aliases": [
+     "vutrisiran"
+    ],
+    "clinical_trials": [
+     "FDA approval June 2022 for hATTR amyloidosis with polyneuropathy in adults",
+     "FDA sNDA approval March 2025 for ATTR amyloidosis with cardiomyopathy",
+     "European Commission approval June 2025 for ATTR amyloidosis with cardiomyopathy"
+    ],
+    "indication": "hATTR amyloidosis with polyneuropathy; ATTR amyloidosis with cardiomyopathy",
+    "mechanism_of_action": "Subcutaneously administered RNAi therapeutic targeting TTR; silences TTR mRNA, reducing production of TTR protein",
+    "name": "AMVUTTRA",
+    "status": "Approved",
+    "target": "TTR (transthyretin) mRNA",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "alny-cemdisiran": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Phase 3 clinical trial in paroxysmal nocturnal hemoglobinuria (with pozelimab)",
+     "Phase 3 clinical trials in myasthenia gravis and geographic atrophy (monotherapy and with pozelimab)",
+     "Phase 3 NIMBLE clinical trial in generalized myasthenia gravis: monotherapy met primary and key secondary endpoints (August 2025)"
+    ],
+    "indication": "complement-mediated diseases; paroxysmal nocturnal hemoglobinuria; myasthenia gravis; geographic atrophy",
+    "mechanism_of_action": "Subcutaneously administered, investigational RNAi therapeutic targeting the C5 component of the complement pathway",
+    "name": "cemdisiran",
+    "status": "Phase 3",
+    "target": "C5 component of the complement pathway",
+    "upcoming_milestones": [
+     "U.S. regulatory submission for cemdisiran monotherapy planned first quarter of 2026"
+    ]
+   }
+  ]
+ },
+ "alny-elebsiran": {
+  "programs": [
+   {
+    "aliases": [
+     "ALN-HBV02",
+     "VIR-2218"
+    ],
+    "clinical_trials": [
+     "ECLIPSE 1 Phase 3 clinical trial in CHD (with tobevibart), fully enrolled, topline data expected Q4 2026",
+     "ECLIPSE 2 Phase 3 clinical trial (switch to elebsiran and tobevibart in bulevirtide non-responders)",
+     "ECLIPSE 3 Phase 2b trial (elebsiran and tobevibart vs bulevirtide monotherapy)",
+     "Phase 2 SOLSTICE clinical trial: tobevibart and elebsiran achieved 88% undetectable HDV RNA rate at Week 96"
+    ],
+    "indication": "chronic hepatitis delta (CHD)",
+    "mechanism_of_action": "Subcutaneously administered, investigational RNAi therapeutic targeting the HBV genome; inhibits expression of all HBV proteins including hepatitis B surface antigen",
+    "name": "elebsiran",
+    "status": "Phase 3",
+    "target": "HBV genome",
+    "upcoming_milestones": [
+     "Topline data from ECLIPSE 1 expected Q4 2026; ECLIPSE 2 and 3 topline data expected Q1 2027"
+    ]
+   }
+  ]
+ },
+ "alny-givlaari": {
+  "programs": [
+   {
+    "aliases": [
+     "givosiran"
+    ],
+    "clinical_trials": [],
+    "indication": "acute hepatic porphyria (AHP)",
+    "mechanism_of_action": "GalNAc-conjugate RNA therapeutic that reduces induced liver aminolevulinic acid synthase 1 (ALAS1) mRNA, reducing toxins associated with AHP attacks; subcutaneous injection",
+    "name": "GIVLAARI",
+    "status": "Approved",
+    "target": "ALAS1 mRNA",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "alny-htt02": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Phase 1b clinical trial in adult patients with HD initiated October 2025 (NCT06585449)"
+    ],
+    "indication": "Huntington's disease (HD)",
+    "mechanism_of_action": "Intrathecally administered RNAi therapeutic targeting huntingtin (HTT); targets a conserved sequence in exon 1 of HTT mRNA; C16-siRNA delivery platform",
+    "name": "ALN-HTT02",
+    "status": "Phase 1b",
+    "target": "huntingtin (HTT)",
+    "upcoming_milestones": [
+     "Initial data from Phase 1b trial expected second half of 2026"
+    ]
+   }
+  ]
+ },
+ "alny-leqvio": {
+  "programs": [
+   {
+    "aliases": [
+     "inclisiran"
+    ],
+    "clinical_trials": [
+     "ORION-4 Phase 3 cardiovascular outcomes trial in secondary prevention, co-sponsored by Novartis and Oxford University",
+     "VICTORION-2-PREVENT Phase 3 cardiovascular outcomes trial, Novartis-sponsored"
+    ],
+    "indication": "hypercholesterolemia; heterozygous familial hypercholesterolemia (HeFH); atherosclerotic cardiovascular disease (ASCVD)",
+    "mechanism_of_action": "Subcutaneously administered siRNA targeting PCSK9 to reduce LDL-C levels",
+    "name": "Leqvio",
+    "status": "Approved",
+    "target": "PCSK9",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "alny-mivelsiran": {
+  "programs": [
+   {
+    "aliases": [
+     "ALN-APP"
+    ],
+    "clinical_trials": [
+     "Phase 1 clinical trial in early-onset AD (initiated early 2022); positive single and multiple dose data July 2025",
+     "cAPPricorn-1 Phase 2 clinical trial in CAA, dosing initiated July 2024, enrollment ongoing"
+    ],
+    "indication": "cerebral amyloid angiopathy (CAA); Alzheimer's disease (AD)",
+    "mechanism_of_action": "Intrathecally administered RNAi therapeutic targeting amyloid precursor protein (APP); decreases APP mRNA in the CNS; first program using C16 conjugate technology",
+    "name": "mivelsiran",
+    "status": "Phase 2",
+    "target": "amyloid precursor protein (APP)",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "alny-nucresiran": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Phase 1 study in healthy volunteers: single doses of 300 mg or higher achieved mean TTR reduction greater than 90% at Day 15, peak 96% at Day 29, sustained above 90% at Day 180",
+     "TRITON-PN Phase 3 clinical trial in hATTR polyneuropathy initiated September 2025",
+     "TRITON-CM Phase 3 clinical trial in ATTR amyloidosis with cardiomyopathy initiated June 2025"
+    ],
+    "indication": "ATTR amyloidosis",
+    "mechanism_of_action": "Next-generation investigational RNAi therapeutic using IKARIA technology; rapid knockdown of TTR allowing less frequent dosing",
+    "name": "nucresiran",
+    "status": "Phase 3",
+    "target": "TTR",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "alny-onpattro": {
+  "programs": [
+   {
+    "aliases": [
+     "patisiran"
+    ],
+    "clinical_trials": [
+     "Phase 4 clinical trial in hATTR amyloidosis patients with polyneuropathy due to a T60A or V122I variant",
+     "ANVISA Brazil approval February 2025 for ATTR amyloidosis with cardiomyopathy"
+    ],
+    "indication": "hATTR amyloidosis with polyneuropathy; ATTR amyloidosis with cardiomyopathy (Brazil)",
+    "mechanism_of_action": "Intravenously administered RNAi therapeutic targeting TTR; silences TTR mRNA, reducing TTR protein production in the liver",
+    "name": "ONPATTRO",
+    "status": "Approved",
+    "target": "TTR mRNA",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "alny-oxlumo": {
+  "programs": [
+   {
+    "aliases": [
+     "lumasiran"
+    ],
+    "clinical_trials": [],
+    "indication": "primary hyperoxaluria type 1 (PH1)",
+    "mechanism_of_action": "RNAi therapeutic that degrades HAO1 mRNA, reducing synthesis of glycolate oxidase and inhibiting hepatic oxalate production; ESC-GalNAc conjugate",
+    "name": "OXLUMO",
+    "status": "Approved",
+    "target": "hydroxyacid oxidase 1 (HAO1) mRNA",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "alny-qfitlia": {
+  "programs": [
+   {
+    "aliases": [
+     "fitusiran"
+    ],
+    "clinical_trials": [
+     "FDA approval March 2025 for routine prophylaxis in adult and pediatric patients 12 years and older with hemophilia A or B",
+     "China NMPA approval December 2025 for routine prophylaxis in hemophilia A or B"
+    ],
+    "indication": "hemophilia A or B, with or without factor VIII or IX inhibitors",
+    "mechanism_of_action": "Subcutaneously administered RNAi therapeutic targeting antithrombin (AT); lowers AT to promote thrombin generation and prevent bleeding",
+    "name": "Qfitlia",
+    "status": "Approved",
+    "target": "antithrombin (AT)",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "alny-zilebesiran": {
+  "notes": "ALN-AGT01 RVR-001 (a reversal agent mentioned in passing) is excluded: no indication or trial detail in the chunk.",
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "KARDIA-3 Phase 2 clinical trial as add-on therapy in high cardiovascular risk, uncontrolled hypertension; met objective August 2025",
+     "ZENITH Phase 3 cardiovascular outcomes trial initiated September 2025"
+    ],
+    "indication": "hypertension",
+    "mechanism_of_action": "Investigational, subcutaneously administered RNAi therapeutic targeting angiotensinogen (AGT)",
+    "name": "zilebesiran",
+    "status": "Phase 3",
+    "target": "angiotensinogen (AGT)",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-alk7": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Phase 1/2a clinical trial (ongoing)"
+    ],
+    "indication": "obesity",
+    "mechanism_of_action": "Designed to silence adipocyte expression of the ACVR1C gene to reduce production of Activin receptor-like kinase 7 (ALK7)",
+    "name": "ARO-ALK7",
+    "status": "Phase 1/2a",
+    "target": "ACVR1C (ALK7)",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-c3": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Phase 1/2a clinical trial completed"
+    ],
+    "indication": "complement mediated renal disease",
+    "mechanism_of_action": "Designed to reduce production of complement component 3 (C3)",
+    "name": "ARO-C3",
+    "status": "Phase 1/2a completed",
+    "target": "C3",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-cfb": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Phase 1/2a clinical trial completed"
+    ],
+    "indication": "complement mediated kidney diseases; immunoglobulin A nephropathy (IgAN)",
+    "mechanism_of_action": "Designed to reduce hepatic expression of complement factor B (CFB), a regulator that amplifies complement alternative pathway activation",
+    "name": "ARO-CFB",
+    "status": "Phase 1/2a completed",
+    "target": "CFB",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-daplusiran": {
+  "programs": [
+   {
+    "aliases": [
+     "GSK5637608",
+     "JNJ-3989"
+    ],
+    "clinical_trials": [
+     "Phase 2 study of daplusiran/tomligisiran followed by bepirovirsen in chronic hepatitis B (GSK conducting)"
+    ],
+    "indication": "chronic hepatitis B virus infection",
+    "mechanism_of_action": "Third-generation subcutaneously administered RNAi therapeutic candidate for chronic hepatitis B virus infection",
+    "name": "daplusiran/tomligisiran",
+    "status": "Phase 2",
+    "target": "",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-dimer": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Phase 1/2a clinical trial: interim data showed mean maximal single-dose reductions in serum PCSK9 of 72% and APOC3 of 88%"
+    ],
+    "indication": "mixed hyperlipidemia",
+    "mechanism_of_action": "Dual functional RNAi molecule designed to silence expression of PCSK9 and APOC3 genes in hepatocytes in a single molecule",
+    "name": "ARO-DIMER-PA",
+    "status": "Phase 1/2a",
+    "target": "PCSK9 and APOC3",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-fazirsiran": {
+  "programs": [
+   {
+    "aliases": [
+     "TAK-999",
+     "ARO-AAT"
+    ],
+    "clinical_trials": [
+     "Multiple Phase 3 studies including REDWOOD (Takeda conducting)"
+    ],
+    "indication": "liver disease associated with alpha-1 antitrypsin deficiency (AATD)",
+    "mechanism_of_action": "Subcutaneously administered RNAi therapeutic designed to reduce production of mutant Z-AAT protein by silencing the AAT gene, preventing Z-AAT accumulation in the liver",
+    "name": "fazirsiran",
+    "status": "Phase 3",
+    "target": "AAT gene",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-gsk4532990": {
+  "programs": [
+   {
+    "aliases": [
+     "ARO-HSD"
+    ],
+    "clinical_trials": [
+     "Phase 2b clinical trials in ALD (GSK conducting)"
+    ],
+    "indication": "alcohol-related liver disease (ALD)",
+    "mechanism_of_action": "Designed to reduce production of HSD17B13, a hydroxysteroid dehydrogenase involved in metabolism of hormones, fatty acids and bile acids",
+    "name": "GSK-4532990",
+    "status": "Phase 2b",
+    "target": "HSD17B13",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-inhbe": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Phase 1/2a clinical trial (ongoing)"
+    ],
+    "indication": "obesity",
+    "mechanism_of_action": "Designed to reduce hepatic expression of the INHBE gene and its secreted gene product, Activin E",
+    "name": "ARO-INHBE",
+    "status": "Phase 1/2a",
+    "target": "INHBE",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-mapt": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Phase 1/2a clinical trial: interim data showed mean cerebrospinal fluid total tau reduction of 73% on Day 105, maximum individual reduction 85%"
+    ],
+    "indication": "Alzheimer's disease and tauopathies",
+    "mechanism_of_action": "Investigational RNAi-based therapy designed to silence CNS expression of the microtubule associated protein tau (MAPT) gene, which encodes the tau protein; first Arrowhead therapy to use a new delivery system achieving blood-brain-barrier penetration",
+    "name": "ARO-MAPT",
+    "status": "Phase 1/2a",
+    "target": "MAPT (tau)",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-olpasiran": {
+  "programs": [
+   {
+    "aliases": [
+     "AMG 890",
+     "ARO-LPA"
+    ],
+    "clinical_trials": [
+     "Phase 2 clinical study in subjects with elevated lipoprotein(a); results reported November 2022",
+     "OCEAN Phase 3 study assessing impact on major cardiovascular events, started December 2022"
+    ],
+    "indication": "atherosclerotic cardiovascular disease (ASCVD) with elevated lipoprotein(a)",
+    "mechanism_of_action": "Designed to reduce production of apolipoprotein A, a key component of lipoprotein(a)",
+    "name": "olpasiran",
+    "status": "Phase 3",
+    "target": "apolipoprotein(a) (LPA)",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-plozasiran-shtg": {
+  "programs": [
+   {
+    "aliases": [
+     "ARO-APOC3"
+    ],
+    "clinical_trials": [
+     "Phase 3 SHASTA-3 and SHASTA-4: median triglyceride reductions of 79% and 81% at Month 12; more than 90% of patients achieved triglycerides below 500 mg/dL",
+     "Phase 3 SHASTA-5 and MUIR-3 studies ongoing or completed"
+    ],
+    "indication": "severe hypertriglyceridemia (sHTG)",
+    "mechanism_of_action": "Designed to reduce production of apolipoprotein C-III (APOC3), a key regulator of triglyceride metabolism",
+    "name": "plozasiran",
+    "status": "Phase 3",
+    "target": "APOC3",
+    "upcoming_milestones": [
+     "Supplemental New Drug Application submitted to FDA; potential U.S. launch in sHTG in Q2 2027"
+    ]
+   }
+  ]
+ },
+ "arwr-rage": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Phase 2 clinical trial assessing efficacy on small airway dysfunction in allergen-induced mild asthma"
+    ],
+    "indication": "inflammatory pulmonary disease; asthma",
+    "mechanism_of_action": "Designed to reduce production of the Receptor for Advanced Glycation End products (RAGE)",
+    "name": "ARO-RAGE",
+    "status": "Phase 2",
+    "target": "RAGE",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-redemplo": {
+  "programs": [
+   {
+    "aliases": [
+     "plozasiran"
+    ],
+    "clinical_trials": [],
+    "indication": "familial chylomicronemia syndrome (FCS)",
+    "mechanism_of_action": "siRNA therapeutic designed to suppress production of apolipoprotein C-III (APOC3), a protein that raises triglyceride levels",
+    "name": "REDEMPLO",
+    "status": "Approved",
+    "target": "APOC3 gene",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-srp1001": {
+  "programs": [
+   {
+    "aliases": [
+     "ARO-DUX4"
+    ],
+    "clinical_trials": [
+     "Phase 1/2a clinical trial (Sarepta investigating)"
+    ],
+    "indication": "facioscapulohumeral muscular dystrophy (FSHD)",
+    "mechanism_of_action": "Designed to target the gene encoding human double homeobox 4 (DUX4) protein",
+    "name": "SRP-1001",
+    "status": "Phase 1/2a",
+    "target": "DUX4",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-srp1002": {
+  "programs": [
+   {
+    "aliases": [
+     "ARO-MMP7"
+    ],
+    "clinical_trials": [
+     "Phase 1/2a clinical trial (Sarepta investigating)"
+    ],
+    "indication": "idiopathic pulmonary fibrosis (IPF)",
+    "mechanism_of_action": "Designed to reduce expression of matrix metalloproteinase 7 (MMP7)",
+    "name": "SRP-1002",
+    "status": "Phase 1/2a",
+    "target": "MMP7",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-srp1003": {
+  "programs": [
+   {
+    "aliases": [
+     "ARO-DM1"
+    ],
+    "clinical_trials": [
+     "Phase 1/2a clinical trial (Sarepta investigating)"
+    ],
+    "indication": "type 1 myotonic dystrophy (DM1)",
+    "mechanism_of_action": "Designed to reduce expression of the dystrophia myotonica protein kinase (DMPK) gene",
+    "name": "SRP-1003",
+    "status": "Phase 1/2a",
+    "target": "DMPK",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-srp1004": {
+  "programs": [
+   {
+    "aliases": [
+     "ARO-ATXN2"
+    ],
+    "clinical_trials": [
+     "Phase 1/2a clinical trial (Sarepta investigating)"
+    ],
+    "indication": "spinocerebellar ataxia 2 (SCA2)",
+    "mechanism_of_action": "Designed to reduce expression of the ATXN2 gene",
+    "name": "SRP-1004",
+    "status": "Phase 1/2a",
+    "target": "ATXN2",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "arwr-zodasiran": {
+  "programs": [
+   {
+    "aliases": [
+     "ARO-ANG3"
+    ],
+    "clinical_trials": [
+     "YOSEMITE Phase 3 clinical trial in adolescent and adult subjects with HoFH, expected to complete mid-2027"
+    ],
+    "indication": "homozygous familial hypercholesterolemia (HoFH)",
+    "mechanism_of_action": "Designed to reduce production of angiopoietin-like protein 3 (ANGPTL3), a liver-synthesized inhibitor of lipoprotein lipase and endothelial lipase",
+    "name": "zodasiran",
+    "status": "Phase 3",
+    "target": "ANGPTL3",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-bepirovirsen": {
+  "programs": [
+   {
+    "aliases": [
+     "GSK3228836"
+    ],
+    "clinical_trials": [
+     "B-Well 1 and B-Well 2 pivotal Phase 3 studies: met primary endpoint of statistically significant and clinically meaningful functional cure rate (January 2026)"
+    ],
+    "indication": "chronic hepatitis B (CHB)",
+    "mechanism_of_action": "Investigational RNA-targeted medicine designed to inhibit production of viral proteins associated with hepatitis B virus (HBV); suppresses HBsAg and stimulates the immune system",
+    "name": "bepirovirsen",
+    "status": "Phase 3",
+    "target": "HBV",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-dawnzera": {
+  "programs": [
+   {
+    "aliases": [
+     "donidalorsen"
+    ],
+    "clinical_trials": [
+     "Phase 3 OASIS-HAE study: statistically significant reduction in HAE attack rate",
+     "Phase 3 OASISplus study and Phase 2 study including open-label extension"
+    ],
+    "indication": "hereditary angioedema (HAE) prophylaxis",
+    "mechanism_of_action": "Prekallikrein (PKK)-directed antisense oligonucleotide; reduces production of PKK to prevent hereditary angioedema attacks",
+    "name": "DAWNZERA",
+    "status": "Approved",
+    "target": "prekallikrein (PKK)",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-eplontersen-cm": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "CARDIO-TTRansform Phase 3 cardiovascular outcome study in ATTR-CM (ongoing)"
+    ],
+    "indication": "hereditary or wild-type transthyretin-mediated amyloid cardiomyopathy (ATTR-CM)",
+    "mechanism_of_action": "Investigational RNA-targeted medicine designed to degrade mutant and wild-type TTR mRNA, reducing serum TTR protein and tissue deposits",
+    "name": "eplontersen",
+    "status": "Phase 3",
+    "target": "TTR mRNA",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-obudanersen": {
+  "programs": [
+   {
+    "aliases": [
+     "ION582"
+    ],
+    "clinical_trials": [
+     "Phase 3 REVEAL study in children and adults with AS (ongoing)",
+     "Phase 1/2 HALOS study: positive 12- and 18-month long-term extension data"
+    ],
+    "indication": "Angelman syndrome (AS)",
+    "mechanism_of_action": "Investigational RNA-targeted medicine designed to inhibit expression of the UBE3A antisense transcript (UBE3A-ATS) and increase production of UBE3A protein",
+    "name": "obudanersen",
+    "status": "Phase 3",
+    "target": "UBE3A antisense transcript (UBE3A-ATS)",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-olezarsen-shtg": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Phase 3 CORE, CORE2 and ESSENCE studies: up to 72% placebo-adjusted mean reduction in fasting triglycerides at 6 months; 85% reduction in adjudicated acute pancreatitis events at 12 months"
+    ],
+    "indication": "severe hypertriglyceridemia (sHTG)",
+    "mechanism_of_action": "Investigational RNA-targeted medicine designed to lower production of apoC-III, a protein produced in the liver that regulates triglyceride metabolism",
+    "name": "olezarsen",
+    "status": "Under FDA review",
+    "target": "apoC-III (APOC-III)",
+    "upcoming_milestones": [
+     "FDA PDUFA action date June 30, 2026"
+    ]
+   }
+  ]
+ },
+ "ionis-pelacarsen": {
+  "programs": [
+   {
+    "aliases": [
+     "TQJ230"
+    ],
+    "clinical_trials": [
+     "Lp(a)HORIZON Phase 3 cardiovascular outcome study (ongoing)",
+     "Phase 2 study: statistically significant and dose-dependent reductions in Lp(a) (November 2018)"
+    ],
+    "indication": "hyperlipoproteinemia(a); elevated Lp(a) with cardiovascular disease",
+    "mechanism_of_action": "Investigational RNA-targeted medicine designed to inhibit production of apolipoprotein(a) (Apo(a)) in the liver, reducing lipoprotein(a) (Lp(a)) in blood",
+    "name": "pelacarsen",
+    "status": "Phase 3",
+    "target": "apolipoprotein(a) (Apo(a))",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-qalsody": {
+  "programs": [
+   {
+    "aliases": [
+     "tofersen"
+    ],
+    "clinical_trials": [
+     "Phase 3 VALOR study and Phase 3 open-label extension: earlier initiation slowed declines in clinical function, respiratory function, muscle strength and quality of life",
+     "Phase 1 study in healthy volunteers and Phase 1/2 ascending dose study"
+    ],
+    "indication": "ALS in adults who have SOD1-ALS",
+    "mechanism_of_action": "Antisense medicine that inhibits production of SOD1 protein",
+    "name": "QALSODY",
+    "status": "Approved",
+    "target": "SOD1",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-sefaxersen": {
+  "programs": [
+   {
+    "aliases": [
+     "IONIS-FB-LRx",
+     "RO7434656"
+    ],
+    "clinical_trials": [
+     "IMAGINATION Phase 3 study in IgAN initiated April 2023",
+     "Phase 2 open-label study: robust sustained reductions in complement FB and proteinuria with preserved kidney function over 6 months"
+    ],
+    "indication": "immunoglobulin A nephropathy (IgAN)",
+    "mechanism_of_action": "Investigational RNA-targeted medicine designed to reduce production of complement factor B (FB) and lower activation of the alternative complement pathway",
+    "name": "sefaxersen",
+    "status": "Phase 3",
+    "target": "complement factor B (FB)",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-spinraza": {
+  "programs": [
+   {
+    "aliases": [
+     "nusinersen"
+    ],
+    "clinical_trials": [
+     "Phase 3 ENDEAR study in infantile-onset SMA and Phase 3 CHERISH study in later-onset SMA",
+     "SHINE open-label extension study",
+     "Phase 2/3 DEVOTE study of a higher dose of SPINRAZA"
+    ],
+    "indication": "spinal muscular atrophy (SMA)",
+    "mechanism_of_action": "SMN2-directed antisense medicine; increases production of functional survival motor neuron (SMN) protein",
+    "name": "SPINRAZA",
+    "status": "Approved",
+    "target": "SMN2",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-tegsedi": {
+  "programs": [
+   {
+    "aliases": [
+     "inotersen"
+    ],
+    "clinical_trials": [
+     "Phase 3 NEURO-TTR study in ATTRv-PN"
+    ],
+    "indication": "ATTRv-PN in adults",
+    "mechanism_of_action": "Transthyretin-directed antisense oligonucleotide; prevents production of TTR protein, reducing amyloid buildup",
+    "name": "TEGSEDI",
+    "status": "Approved",
+    "target": "TTR",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-tofersen-pre": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [],
+    "indication": "presymptomatic individuals with a SOD1 genetic mutation",
+    "mechanism_of_action": "",
+    "name": "tofersen",
+    "status": "In development",
+    "target": "SOD1",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-tryngolza": {
+  "programs": [
+   {
+    "aliases": [
+     "olezarsen"
+    ],
+    "clinical_trials": [
+     "Phase 3 Balance study in adults with genetically identified FCS: statistically significant reduction in triglyceride levels and clinically meaningful reduction in acute pancreatitis events"
+    ],
+    "indication": "familial chylomicronemia syndrome (FCS)",
+    "mechanism_of_action": "APOC-III-directed antisense medicine; lowers production of apolipoprotein C-III (apoC-III), a key regulator of triglyceride metabolism",
+    "name": "TRYNGOLZA",
+    "status": "Approved",
+    "target": "apoC-III (APOC-III)",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-ulefnersen": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "FUSION Phase 3 study in FUS-ALS initiated April 2021"
+    ],
+    "indication": "ALS caused by mutations in the FUS gene (FUS-ALS)",
+    "mechanism_of_action": "Investigational RNA-targeted medicine designed to reduce production of the fused in sarcoma (FUS) protein",
+    "name": "ulefnersen",
+    "status": "Phase 3",
+    "target": "FUS",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-wainua": {
+  "programs": [
+   {
+    "aliases": [
+     "eplontersen"
+    ],
+    "clinical_trials": [
+     "Phase 3 NEURO-TTRansform study in ATTRv-PN: statistically significant and clinically meaningful change in serum TTR concentration and mNIS+7"
+    ],
+    "indication": "polyneuropathy of hereditary transthyretin-mediated amyloidosis (ATTRv-PN)",
+    "mechanism_of_action": "Transthyretin-directed antisense oligonucleotide; degrades mutant and wild-type TTR mRNA, reducing serum TTR protein and tissue deposits",
+    "name": "WAINUA",
+    "status": "Approved",
+    "target": "TTR mRNA",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-waylivra": {
+  "programs": [
+   {
+    "aliases": [
+     "volanesorsen"
+    ],
+    "clinical_trials": [
+     "Phase 3 APPROACH study and Phase 3 COMPASS study (FCS)",
+     "Phase 3 BROADEN study (FPL)"
+    ],
+    "indication": "familial chylomicronemia syndrome (FCS); familial partial lipodystrophy (FPL, Brazil)",
+    "mechanism_of_action": "Antisense oligonucleotide that inhibits production of apoC-III, a key regulator of triglyceride levels",
+    "name": "WAYLIVRA",
+    "status": "Approved",
+    "target": "apoC-III (APOC-III)",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "ionis-zilganersen": {
+  "programs": [
+   {
+    "aliases": [
+     "ION373"
+    ],
+    "clinical_trials": [
+     "Pivotal Phase 1-3 study: zilganersen 50 mg showed statistically significant stabilization of gait speed on the 10-Meter Walk Test at week 61 (mean difference 33.3%, p=0.0412)"
+    ],
+    "indication": "Alexander disease (AxD)",
+    "mechanism_of_action": "Investigational RNA-targeted medicine designed to inhibit production of glial fibrillary acidic protein (GFAP)",
+    "name": "zilganersen",
+    "status": "NDA submitted",
+    "target": "GFAP",
+    "upcoming_milestones": [
+     "New Drug Application submitted to FDA January 2026"
+    ]
+   }
+  ]
+ },
+ "wve-003": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "SELECT-HD Phase 1b/2a trial: multi-dose 30 mg every 8 weeks showed up to mean 46% reduction in CSF mHTT with preservation of wtHTT; statistically significant correlation between mHTT reduction and slowing of caudate atrophy"
+    ],
+    "indication": "Huntington's disease (HD)",
+    "mechanism_of_action": "Stereopure allele-selective oligonucleotide (PN chemistry) that selectively targets rs362273 (mHTT SNP3) to lower mutant huntingtin mRNA while preserving wild-type huntingtin protein",
+    "name": "WVE-003",
+    "status": "Phase 1b/2a",
+    "target": "mHTT mRNA (rs362273 / SNP3 in HTT gene)",
+    "upcoming_milestones": [
+     "IND application prepared for potentially registrational Phase 2/3 study, to be submitted with a prospective strategic partner; FDA supportive of accelerated approval pathway (November 2024)"
+    ]
+   }
+  ]
+ },
+ "wve-003-n531-10q": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [],
+    "indication": "Huntington's disease (HD)",
+    "mechanism_of_action": "Clinical-stage stereopure allele-selective oligonucleotide (PN chemistry) that selectively targets rs362273 (mHTT SNP3) in the HTT gene",
+    "name": "WVE-003",
+    "status": "Clinical-stage",
+    "target": "mHTT mRNA (rs362273 / SNP3)",
+    "upcoming_milestones": [
+     "Partnering discussions ongoing"
+    ]
+   },
+   {
+    "aliases": [],
+    "clinical_trials": [],
+    "indication": "Duchenne muscular dystrophy (DMD)",
+    "mechanism_of_action": "Clinical-stage compound designed to skip exon 53 within the dystrophin gene",
+    "name": "WVE-N531",
+    "status": "Clinical-stage",
+    "target": "dystrophin pre-mRNA (exon 53)",
+    "upcoming_milestones": [
+     "Partnering discussions ongoing"
+    ]
+   }
+  ]
+ },
+ "wve-006-data": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "RestorAATion-2 study (September 2025 data): 200 mg multidose cohort reached 11.9 uM total AAT and 7.2 uM M-AAT; M-AAT 64.4% of total AAT; mutant Z-AAT declined 60.3% from baseline",
+     "RestorAATion-2 fully enrolled through the 600 mg cohort; dosing ongoing"
+    ],
+    "indication": "alpha-1 antitrypsin deficiency (AATD)",
+    "mechanism_of_action": "GalNAc-conjugated RNA editing oligonucleotide (AIMer) that uses endogenous ADAR enzymes to correct a single base in mutant SERPINA1 mRNA",
+    "name": "WVE-006",
+    "status": "Phase 1b/2a",
+    "target": "SERPINA1 mRNA",
+    "upcoming_milestones": [
+     "Data from 400 mg multidose cohort expected Q1 2026; regulatory feedback on potential accelerated approval pathway expected mid-2026"
+    ]
+   }
+  ]
+ },
+ "wve-006-mech": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Preclinical AATD mouse model (NSG-PiZ): serum AAT protein up to 30 uM (7-fold increase); ~50% wild-type M-AAT protein restored; 3-fold increase in neutrophil elastase inhibition",
+     "RestorAATion-1 study in healthy volunteers and RestorAATion-2 Phase 1b/2a open-label study in AATD patients"
+    ],
+    "indication": "alpha-1 antitrypsin deficiency (AATD)",
+    "mechanism_of_action": "GalNAc-conjugated RNA editing oligonucleotide (AIMer) that uses endogenous ADAR enzymes to correct a single base in mutant SERPINA1 mRNA, restoring wild-type AAT protein",
+    "name": "WVE-006",
+    "status": "Phase 1b/2a",
+    "target": "SERPINA1 mRNA",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "wve-007-inlight": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "INLIGHT Phase 1 single ascending dose trial in adults with overweight or obesity; December 2025 interim data: single 240 mg dose led to 9.4% reduction in visceral fat, 4.5% reduction in total body fat and 3.2% increase in lean mass at Day 85; maximum serum Activin E reductions of 78%"
+    ],
+    "indication": "obesity",
+    "mechanism_of_action": "GalNAc-siRNA (SpiNA design) that silences INHBE mRNA to induce fat loss by stimulating lipolysis while preserving muscle mass",
+    "name": "WVE-007",
+    "status": "Phase 1",
+    "target": "INHBE mRNA",
+    "upcoming_milestones": [
+     "Six-month follow-up data from Cohort 2 (240 mg) and three-month data from Cohort 3 (400 mg) expected Q1 2026; Phase 2a multidose portion planned first half of 2026"
+    ]
+   }
+  ]
+ },
+ "wve-007-mech": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Preclinical diet-induced obesity mouse models: single dose showed potent, durable INHBE silencing and greater than 70% Activin E reductions; weight loss driven by visceral fat loss with muscle preserved"
+    ],
+    "indication": "obesity",
+    "mechanism_of_action": "GalNAc-conjugated siRNA (SpiNA design) that silences INHBE mRNA to induce fat loss by stimulating lipolysis while preserving muscle mass",
+    "name": "WVE-007",
+    "status": "Preclinical",
+    "target": "INHBE mRNA",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "wve-008-10k": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Preclinical studies: PNPLA3 GalNAc-AIMer restores functional PNPLA3 protein and decreases lipid accumulation"
+    ],
+    "indication": "PNPLA3 I148M liver disease; metabolic dysfunction-associated fatty liver disease (MAFLD); metabolic dysfunction-associated steatohepatitis (MASH)",
+    "mechanism_of_action": "GalNAc-conjugated RNA editing oligonucleotide (AIMer); RNA editing approach to restore, rather than silence, PNPLA3 function",
+    "name": "WVE-008",
+    "status": "Preclinical",
+    "target": "PNPLA3",
+    "upcoming_milestones": [
+     "Clinical trial application expected in 2026"
+    ]
+   }
+  ]
+ },
+ "wve-008-10q": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "Preclinical studies: PNPLA3 GalNAc-AIMer restores functional PNPLA3 protein and decreases lipid accumulation"
+    ],
+    "indication": "PNPLA3 I148M liver disease",
+    "mechanism_of_action": "GalNAc-conjugated RNA editing oligonucleotide (AIMer) that restores functional PNPLA3 protein",
+    "name": "WVE-008",
+    "status": "Preclinical",
+    "target": "PNPLA3",
+    "upcoming_milestones": [
+     "Clinical trial application expected Q4 2026"
+    ]
+   }
+  ]
+ },
+ "wve-bifunctional-neg": {
+  "notes": "The chunk describes an unnamed bifunctional oligonucleotide (edits UGP2, silences TTR) with no drug name. Per the clinic-bot exclusion rules it is NOT a program, so the extract-all label is an empty list.",
+  "programs": []
+ },
+ "wve-n531-data": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [
+     "FORWARD-53 Phase 1b/2a trial: mean skeletal muscle concentrations ~41,000 ng/g with 61-day half-life; 3.8 second improvement in Time-to-Rise vs natural history at 48 weeks; dystrophin expression averaged 7.8% with 88% of boys above 5%; no SAEs",
+     "FORWARD-53 extension ongoing with monthly dosing"
+    ],
+    "indication": "Duchenne muscular dystrophy (DMD)",
+    "mechanism_of_action": "Exon 53 splicing oligonucleotide designed to skip exon 53 within the dystrophin gene",
+    "name": "WVE-N531",
+    "status": "Phase 1b/2a",
+    "target": "dystrophin pre-mRNA (exon 53)",
+    "upcoming_milestones": [
+     "New Drug Application planned in 2026 to support accelerated approval"
+    ]
+   }
+  ]
+ },
+ "wve-n531-mech": {
+  "programs": [
+   {
+    "aliases": [],
+    "clinical_trials": [],
+    "indication": "Duchenne muscular dystrophy (DMD)",
+    "mechanism_of_action": "Exon 53 splicing oligonucleotide (PN chemistry) designed to skip exon 53 within the dystrophin gene, restoring the dystrophin mRNA reading frame to produce truncated but functional dystrophin",
+    "name": "WVE-N531",
+    "status": "Phase 1b/2a",
+    "target": "dystrophin pre-mRNA (exon 53)",
+    "upcoming_milestones": []
+   }
+  ]
+ },
+ "wve-prism-neg": {
+  "notes": "Platform/manufacturing description only; no drug program is named, so the extract-all label is an empty list.",
+  "programs": []
+ }
+}
