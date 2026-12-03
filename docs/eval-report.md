@@ -124,16 +124,88 @@ of crashing).
   help; the base model was never taught the JSON schema, so part of the
   gap is format learning, not knowledge.
 
-## Ollama live-generation check
+## Serving verification (Ollama, live — verified Dec 3, 2026)
 
-**Not verified.** The merged model exists (`runs/merged-v1`, 1.9 GB),
-but the GGUF conversion could not be run: `scripts/llama-cpp/`
-contains only the upstream converter entry point, which imports
-llama.cpp's `conversion/` support package — that package is not
-vendored in this repo, and fetching it from the llama.cpp repository
-was blocked by an execution-risk check on the checkout, so the
-conversion step needs an explicit go-ahead before it is attempted.
-Until then there is no `sec-sft-lora` GGUF file and no Ollama
-live-generation transcript; `docs/ollama.md` records the exact
-commands to run once the conversion is unblocked. Nothing in this
-report claims an Ollama result.
+**Verified.** The fine-tuned model is converted to GGUF Q4_K_M and
+serving live in Ollama. Route A (prebuilt tarball) was dead: the
+llama.cpp build b12774 tarball contains `llama-quantize` but no
+`llama-convert-hf-to-gguf` binary. Route B was then explicitly
+authorized: the llama.cpp repo was cloned at build b12774
+(commit `1715275`, "sync : ggml", depth 1, to `/tmp/llama.cpp-repo/`).
+
+**Conversion.** The repo's own `scripts/llama-cpp/convert_hf_to_gguf.py`
+(byte-identical to the clone's b12774 converter) was run with
+`PYTHONPATH=/tmp/llama.cpp-repo:/tmp/llama.cpp-repo/gguf-py`,
+`--outtype bf16`, producing `runs/sec-sft-lora-bf16.gguf`
+(994,156,608 bytes, 290 tensors). One build-time fix was needed:
+`sentencepiece` 0.2.3 was installed in the project venv — the
+converter imports it before its FileNotFoundError fallback to the
+GPT-2 BPE path, which is the correct path for Qwen2's
+`vocab.json`/`merges.txt` (there is no `tokenizer.model`).
+
+**Quantization.** The tarball's `llama-quantize` (same build b12774)
+converted the bf16 file to `runs/sec-sft-lora-q4_k_m.gguf`
+(397,807,680 bytes, 373.71 MiB, 6.3455 BPW, 11.45 s). 144 of 290
+tensors used fallback quantization, which is normal for Q4_K_M
+(norms stay f32, some weights land on q6_K/q5_0/q8_0). The bf16
+intermediate was removed after the live test.
+
+**Ollama.** `ollama create sec-sft-lora -f Modelfile` succeeded;
+model `sec-sft-lora:latest`, 397 MB, ID `fe000262e89c`. The Ollama
+server was already running and was left running. The Modelfile sets
+temperature 0, matching the eval's greedy decoding.
+
+**Live test (held-out, via `/api/chat`, temp 0, num_predict 384,
+exact eval prompt format).** 8 held-out examples, 2 per template
+(`extract_all`, `list_names`, `single_drug`, `mechanism`). The run
+took ~11 minutes under CPU contention (a second llama-server for
+`llama3.2:3b` was also generating on the same 1.5-CPU VM); latency
+reflects the loaded VM, not the model.
+
+- JSON parse rate: **8/8 = 1.000** (eval baseline 0.966 on 58).
+- `extract_all` (n=2): **P=0.500, R=1.000** (TP=1, FP=1, FN=0).
+  OXLUMO extracted correctly; the one FP is `SpiNA` on the
+  `wve-bifunctional-neg` chunk, whose gold is zero programs — SpiNA
+  is a real named entity in that excerpt (a GalNAc-conjugated
+  oligonucleotide platform), treated as a program.
+- `list_names` (n=2): OXLUMO correct (`{"drugs": ["OXLUMO"]}`);
+  SpiNA FP on the same negative chunk. (The gold key is `drugs`.)
+- `single_drug` / `mechanism` (n=4): correct drugs with minor
+  garbles — one letter transposition (`OLXUMO` for OXLUMO), and
+  target expansions `HOXALOGENASE 1 (AO1)` and `PKC (or PKK)`;
+  mechanisms are correct.
+
+**Verdict.** The served Q4_K_M model behaves like the fine-tuned
+model: valid JSON, the right programs, and the same imperfection
+profile the full eval documents (P/R 0.857, not 1.0). The 8-example
+sample is too small to reproduce the aggregate 0.857, and no such
+claim is made. Quantization did not break the model.
+
+**Transcript — `extract_all`, `alny-oxlumo` (held-out).** Input
+excerpt (first ~500 of 2,671 chars; the model saw the full excerpt):
+
+> OXLUMO (lumasiran) — Primary Hyperoxaluria Type 1 (PH1) PH1 is an
+> ultra-rare genetic disease that affects an estimated one to three
+> individuals per million in the U.S. and Europe. PH1 is characterized
+> by oxalate overproduction in the liver. The excess oxalate results in
+> the deposition of calcium oxalate crystals in the kidneys and urinary
+> tract and can lead to the formation of painful and recurrent kidney
+> stones and nephrocalcinosis. […]
+
+Model output (via `ollama run sec-sft-lora`, temp 0):
+
+```json
+{"programs": [{"name": "OXLUMO", "aliases": ["lumasiran"], "mechanism_of_action": "RNAi therapeutic targeting hydroxyacid oxidase 1 (HAO1), inhibiting hepatic production of oxalate; degrades HAO1 mRNA, reducing synthesis of GO, inhibiting hepatic production of oxalate", "target": "hydroxyacid oxidase 1 (HAO1)", "indication": "PH1", "status": "Approved", "clinical_trials": ["approved in U.S. for PH1 treatment to lower urinary oxalate levels; marketing authorization EU for all age groups"], "upcoming_milestones": []}]}
+```
+
+Expected output (gold):
+
+```json
+{"programs": [{"name": "OXLUMO", "aliases": ["lumasiran"], "mechanism_of_action": "RNAi therapeutic that degrades HAO1 mRNA, reducing synthesis of glycolate oxidase and inhibiting hepatic oxalate production; ESC-GalNAc conjugate", "target": "hydroxyacid oxidase 1 (HAO1) mRNA", "indication": "primary hyperoxaluria type 1 (PH1)", "status": "Approved", "clinical_trials": [], "upcoming_milestones": []}]}
+```
+
+Name, aliases, target, indication, and status all match; the
+mechanism wording differs but carries the same facts. The
+`clinical_trials` field is a paraphrase of approval facts rather
+than a trial list — the same kind of field-level softness the eval
+already measures (field token-F1, not exact match).
